@@ -130,7 +130,7 @@ form?.addEventListener("submit", (e) => {
 
     if (!ok) return;
 
-    // No backend required: show success, reset form
+    // No backend required:
     formStatus.textContent = "Thanks! Your message was validated and is ready to be sent (no backend in this assignment).";
     form.reset();
 });

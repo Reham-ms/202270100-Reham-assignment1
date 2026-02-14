@@ -2,7 +2,7 @@
 
 ## Tools Used & Use Cases
 ### Tool 1: ChatGPT
-- Generated a starter folder structure aligned with the assignment instructions.
+
 - Helped draft clean, semantic HTML section layout (header, hero, about, projects, contact).
 - Suggested responsive CSS patterns using Flexbox/Grid and mobile navigation behavior.
 - Helped design JavaScript features (theme toggle with localStorage, greeting message, form validation).
@@ -17,6 +17,8 @@
 ### Challenges
 - AI suggestions sometimes needed adjustment to match the assignment constraints.
 - Some generated code required manual cleanup for readability and consistency.
+
+
 
 ## Learning Outcomes
 - Learned how to build a simple responsive layout using Flexbox/Grid.
