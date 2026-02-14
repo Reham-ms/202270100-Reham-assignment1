@@ -72,7 +72,7 @@ a {
     --shadow: 0 10px 25px rgba(17, 19, 35, 0.08);
 }
 
-/* ========== Layout Utilities ========== */
+/* ========== Layout Utilities ======== */
 .container {
     width: min(1100px, 92%);
     margin: 0 auto;
